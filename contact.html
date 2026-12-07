@@ -1,1 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>North Star Bakery - Contact</title>
+</head>
+<body>
 
+  <header>
+    <img src="bakery-logo.png" alt="North Star Bakery logo">
+    <h1>Contact Us</h1>
+    <p>Ask a question or place an order.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <h2>Where to Find Us</h2>
+    <p>We are on Main Street. Our hours are Tuesday to Sunday, 7am to 6pm. We are closed on Mondays.</p>
+
+    <h2>Send Us a Message</h2>
+    <p>Fill out this form if you have a question or want to pre-order something.</p>
+
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Your Info</legend>
+
+        <p>
+          <label for="name">Your Name</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Your Email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>What You Need</legend>
+
+        <p>
+          <label for="request-type">What is this about?</label><br>
+          <select id="request-type" name="request-type" required>
+            <option value="">Pick one</option>
+            <option value="pre-order">Pre-order</option>
+            <option value="question">General question</option>
+            <option value="event">Event</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="pickup-date">When do you want to pick it up?</label><br>
+          <input type="date" id="pickup-date" name="pickup-date">
+        </p>
+
+        <p>
+          <label for="item-details">What do you want to order?</label><br>
+          <textarea id="item-details" name="item-details" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+          <label for="allergy-notes">Any allergies we should know about?</label><br>
+          <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40"></textarea>
+        </p>
+
+      </fieldset>
+
+      <p>
+        <button type="submit">Send</button>
+      </p>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>North Star Bakery. Main Street. Open Tuesday to Sunday.</p>
+  </footer>
+
+</body>
+</html>
