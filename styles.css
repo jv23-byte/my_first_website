@@ -97,3 +97,21 @@ form {
   padding: 1rem;
   border-radius: 6px;
 }
+
+fieldset {
+  border: 1px solid #d9b382;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+legend {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  color: #6b3e1f;
+}
+
+label {
+  font-family: Verdana, sans-serif;
+  font-size: 0.9rem;
+}
