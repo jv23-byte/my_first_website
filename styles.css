@@ -61,3 +61,39 @@ nav a:hover {
   background-color: #d9b382;
   color: #1a1a1a;
 }
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+} /* setting the main margins so that they never get bigger than this */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #6b3e1f;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #d9b382;
+  font-size: 0.9rem;
+  color: #1a1a1a;
+}
+
+form {
+  background-color: #f3e2c7;
+  padding: 1rem;
+  border-radius: 6px;
+}
