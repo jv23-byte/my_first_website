@@ -142,3 +142,21 @@ button:hover {
   background-color: #d9b382;
   color: #1a1a1a;
 }
+
+@media (min-width: 700px) {
+
+  body {
+    padding: 2rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  nav a {
+    display: inline-block;
+  }
+
+}
