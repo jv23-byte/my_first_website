@@ -93,3 +93,103 @@ function setupFavoriteCheckboxes() {
     });
   }
 }
+
+// error display
+
+function showError(fieldId, message) {
+  var error = document.getElementById(fieldId + "-error");
+  if (error) {
+    error.textContent = message;
+    error.style.display = "block";
+  }
+}
+
+function clearError(fieldId) {
+  var error = document.getElementById(fieldId + "-error");
+  if (error) {
+    error.textContent = "";
+    error.style.display = "none";
+  }
+}
+
+// form validat
+
+function validateForm(event) {
+  var name = document.getElementById("name");
+  var email = document.getElementById("email");
+  var details = document.getElementById("item-details");
+  var valid = true;
+
+  clearError("name");
+  clearError("email");
+  clearError("item-details");
+
+  if (name.value.trim() === "") {
+    showError("name", "Please enter your name.");
+    valid = false;
+  }
+
+  if (email.value.trim() === "") {
+    showError("email", "Please enter your email.");
+    valid = false;
+  } else if (email.value.indexOf("@") === -1 || email.value.indexOf(".") === -1) {
+    showError("email", "Please enter a valid email address.");
+    valid = false;
+  }
+
+  if (details.value.trim().length < 10) {
+    showError("item-details", "Please write at least 10 characters.");
+    valid = false;
+  }
+
+  if (!valid) {
+    event.preventDefault();
+  }
+}
+
+function loadFormData() {
+  var savedName = localStorage.getItem("northStarName");
+  var savedEmail = localStorage.getItem("northStarEmail");
+  var name = document.getElementById("name");
+  var email = document.getElementById("email");
+  if (name && savedName) {
+    name.value = savedName;
+  }
+  if (email && savedEmail) {
+    email.value = savedEmail;
+  }
+}
+
+function saveFormData() {
+  var name = document.getElementById("name");
+  var email = document.getElementById("email");
+  if (name) {
+    localStorage.setItem("northStarName", name.value);
+  }
+  if (email) {
+    localStorage.setItem("northStarEmail", email.value);
+  }
+}
+
+// entry
+function start() {
+  loadFavorites();
+  setupFavoriteCheckboxes();
+  renderFavorites();
+
+  var form = document.getElementById("contact-form");
+  if (form) {
+    loadFormData();
+    form.addEventListener("submit", validateForm);
+    var name = document.getElementById("name");
+    var email = document.getElementById("email");
+    if (name) {
+      name.addEventListener("blur", saveFormData);
+    }
+    if (email) {
+      email.addEventListener("blur", saveFormData);
+    }
+  }
+}
+
+document.addEventListener("DOMContentLoaded", start);
