@@ -128,6 +128,11 @@ textarea {
   font-family: Verdana, sans-serif;
 }
 
+input.favorite-checkbox {
+  width: auto;
+  margin: 0 0.4rem 0 0;
+}
+
 button {
   background-color: #6B3E26;
   color: #FFF8F0;

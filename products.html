@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <title>North Star Bakery - Products</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="favorites.js" defer></script>
 </head>
 <body>
 
@@ -24,31 +25,37 @@
 
   <main>
 
+    <section aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your Favorites</h2>
+      <p id="favorites-empty">You haven't added any favorites yet.</p>
+      <ul id="favorites-list"></ul>
+    </section>
+
     <h2>Breads</h2>
     <p>We bake bread every morning.</p>
     <ul>
-      <li>Sourdough Loaf - $6 to $9</li>
-      <li>Whole Wheat Bread - $5 to $7</li>
-      <li>Baguette - $4 to $5</li>
-      <li>Focaccia - $7 to $9</li>
+      <li>Sourdough Loaf - $6 to $9 <label><input class="favorite-checkbox" type="checkbox" data-id="sourdough"> Favorite Sourdough Loaf</label></li>
+      <li>Whole Wheat Bread - $5 to $7 <label><input class="favorite-checkbox" type="checkbox" data-id="wheat"> Favorite Whole Wheat Bread</label></li>
+      <li>Baguette - $4 to $5 <label><input class="favorite-checkbox" type="checkbox" data-id="baguette"> Favorite Baguette</label></li>
+      <li>Focaccia - $7 to $9 <label><input class="favorite-checkbox" type="checkbox" data-id="focaccia"> Favorite Focaccia</label></li>
     </ul>
     <img src="bakeryfiles/bakery-bread_c.png" alt="Loaves of bread on a shelf">
 
     <h2>Pastries</h2>
     <p>We make these in small batches each day.</p>
     <ul>
-      <li>Croissant - $3 to $4</li>
-      <li>Danish - $4 to $5</li>
-      <li>Cinnamon Roll - $4 to $5</li>
-      <li>Fruit Tart - $5 to $6</li>
+      <li>Croissant - $3 to $4 <label><input class="favorite-checkbox" type="checkbox" data-id="croissant"> Favorite Croissant</label></li>
+      <li>Danish - $4 to $5 <label><input class="favorite-checkbox" type="checkbox" data-id="danish"> Favorite Danish</label></li>
+      <li>Cinnamon Roll - $4 to $5 <label><input class="favorite-checkbox" type="checkbox" data-id="cinnamon"> Favorite Cinnamon Roll</label></li>
+      <li>Fruit Tart - $5 to $6 <label><input class="favorite-checkbox" type="checkbox" data-id="tart"> Favorite Fruit Tart</label></li>
     </ul>
 
     <h2>Cakes</h2>
     <p>We make cakes for birthdays and events. Please order at least one week before you need it.</p>
     <ul>
-      <li>Small Cake - $30 to $40</li>
-      <li>Medium Cake - $45 to $60</li>
-      <li>Large Cake - $65 to $90</li>
+      <li>Small Cake - $30 to $40 <label><input class="favorite-checkbox" type="checkbox" data-id="cake-small"> Favorite Small Cake</label></li>
+      <li>Medium Cake - $45 to $60 <label><input class="favorite-checkbox" type="checkbox" data-id="cake-medium"> Favorite Medium Cake</label></li>
+      <li>Large Cake - $65 to $90 <label><input class="favorite-checkbox" type="checkbox" data-id="cake-large"> Favorite Large Cake</label></li>
     </ul>
     <p>To order a cake, go to the <a href="contact.html">contact page</a>.</p>
 
